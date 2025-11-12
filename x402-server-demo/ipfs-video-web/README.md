@@ -12,8 +12,10 @@ npm run dev
 ```
 
 Usage:
+
 - Paste a gateway URL (e.g. a Pinata or Cloudflare gateway link) or an `ipfs://<CID>` URL into the input and press "Xem".
 
 Notes:
+
 - If you paste `ipfs://Qm...` it will be converted to `https://ipfs.io/ipfs/Qm...` by default.
 - For better performance or reliability you can replace the gateway host in `VideoPlayer.jsx`.
