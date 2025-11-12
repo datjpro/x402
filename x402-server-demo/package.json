@@ -8,5 +8,11 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": ""
+  "description": "",
+  "dependencies": {
+    "@coinbase/x402": "^0.7.1",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "x402-express": "^0.7.1"
+  }
 }
